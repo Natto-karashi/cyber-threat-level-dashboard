@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Threat Level Dashboard",
+  "description": "A vehicle-style real-time cybersecurity threat level scoring engine, analyzing Windows telemetry signals, vulnerability posture, and active attack vectors with secure Gemini AI reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
